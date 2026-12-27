@@ -9,7 +9,7 @@ Gratis y sin registrarte.
 
 ### [👉 Entrar en tooparty.com](https://tooparty.com)
 
-![El planeta de tooparty, con las banderas de los países y fuegos artificiales](imagenes/mundo.jpg)
+![tooparty en el móvil y en el ordenador](imagenes/portada.jpg)
 
 </div>
 
